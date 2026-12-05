@@ -1,5 +1,10 @@
 # gtask
 
+> [!IMPORTANT]
+> **Archived (December 2026).** This repository is no longer maintained. To work with Google Tasks from an AI agent or a terminal, use Google's official [Tasks MCP server](https://developers.google.com/workspace/tasks/guides/configure-mcp-server) or the [Google Workspace CLI (gwscli)](https://developers.google.com/workspace/guides/workspace-cli). The official tools handle one account at a time, so if you need tasks from several accounts in one merged view, you can keep using this tool as it is.
+>
+> **보관 (2026년 12월)** 이 저장소는 2026년 12월부터 더 이상 업데이트하지 않습니다. AI 에이전트나 터미널에서 Google Tasks를 다루려면 Google 공식 [Tasks MCP 서버](https://developers.google.com/workspace/tasks/guides/configure-mcp-server)나 [Google Workspace CLI(gwscli)](https://developers.google.com/workspace/guides/workspace-cli)를 사용하세요. 공식 도구는 한 번에 계정 하나만 다룹니다. 여러 계정의 할 일을 한 화면에서 모아 보는 용도라면 이 도구를 지금처럼 계속 써도 됩니다.
+
 > Google Tasks CLI with multi-account support and a unified merged view.
 
 `gtask` lets you manage tasks across multiple Google accounts (e.g., personal + work) from a single command line. Tasks from all accounts are merged into one view with origin labels, and you can act on any task by its displayed numeric index.

@@ -16,7 +16,8 @@ const program = new Command();
 program
   .name('gtask')
   .description('Google Tasks CLI with multi-account support')
-  .version(pkg.version);
+  .version(pkg.version)
+  .enablePositionalOptions();
 
 program.addCommand(authCommand());
 program.addCommand(listsCommand());

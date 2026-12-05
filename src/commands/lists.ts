@@ -6,6 +6,7 @@ import { listAliases, getAccount } from '../lib/config.js';
 export function listsCommand(): Command {
   const cmd = new Command('lists')
     .description('Show task lists, or manage them via create/rm subcommands')
+    .enablePositionalOptions()
     .option('-a, --account <alias>', 'Filter by account alias')
     .option('--full', 'Show full list IDs (not truncated)')
     .action(async (opts: { account?: string; full?: boolean }) => {
